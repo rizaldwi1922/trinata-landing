@@ -1,0 +1,32 @@
+
+> trinata-landing@0.1.0 lint
+> eslint
+
+
+D:\Rizal\trinata-landing\app\klien\page.tsx
+  8:62  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\Rizal\trinata-landing\app\layanan\page.tsx
+  8:73  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\Rizal\trinata-landing\app\page.tsx
+  2:22  warning  'CheckCircle' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\Rizal\trinata-landing\app\portofolio\page.tsx
+  8:68  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\Rizal\trinata-landing\app\tentang-kami\page.tsx
+  1:10  warning  'Award' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\Rizal\trinata-landing\app\visi-misi\page.tsx
+  31:29   error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  31:140  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  43:29   error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  43:136  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+D:\Rizal\trinata-landing\components\Navbar.tsx
+   8:8   warning  'clsx' is defined but never used                     @typescript-eslint/no-unused-vars
+  30:12  warning  'activeDropdown' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+✖ 11 problems (7 errors, 4 warnings)
+
